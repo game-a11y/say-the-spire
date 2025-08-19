@@ -21,22 +21,23 @@
         <dependency>
             <groupId>com.evacipated.cardcrawl</groupId>
             <artifactId>ModTheSpire</artifactId>
-            <version>2.7.0</version>
+            <version>3.30.3</version>
             <scope>system</scope>
             <systemPath>${basedir}/lib/ModTheSpire.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>com.evacipated.cardcrawl</groupId>
             <artifactId>BaseMod</artifactId>
-            <version>2.14.0</version>
+            <version>5.55.3</version>
             <scope>system</scope>
             <systemPath>${basedir}/lib/BaseMod.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>com.davykager.tolk</groupId>
             <artifactId>Tolk</artifactId>
-            <version>unknown</version>
-            <scope>compile</scope>
+            <version>1.0.0</version>
+            <scope>system</scope>
+            <systemPath>${basedir}/lib/Tolk.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>com.moandjiezana.toml</groupId>
