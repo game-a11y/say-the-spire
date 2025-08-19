@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.unlock;
+
 import com.megacrit.cardcrawl.unlock.AbstractUnlock;
 import com.megacrit.cardcrawl.unlock.UnlockCharacterScreen;
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;

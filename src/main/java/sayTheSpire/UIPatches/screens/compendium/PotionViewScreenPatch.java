@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.screens.compendium;
+
 import java.util.ArrayList;
 import com.megacrit.cardcrawl.potions.AbstractPotion;
 import com.megacrit.cardcrawl.screens.compendium.PotionViewScreen;

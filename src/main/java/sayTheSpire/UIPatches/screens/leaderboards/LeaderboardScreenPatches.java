@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.screens.leaderboards;
+
 import java.util.ArrayList;
 import com.megacrit.cardcrawl.screens.leaderboards.FilterButton;
 import com.megacrit.cardcrawl.screens.leaderboards.LeaderboardEntry;

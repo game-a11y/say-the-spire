@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.actions.common;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.actions.common.ShowMoveNameAction;
 import sayTheSpire.Output;

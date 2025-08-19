@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.screens.custom;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.screens.custom.CustomMod;
 import sayTheSpire.Output;

@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.actions.common;
+
 import com.megacrit.cardcrawl.actions.common.EmptyDeckShuffleAction;
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import basemod.ReflectionHacks;

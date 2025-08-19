@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.screens.splash;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.screens.splash.SplashScreen;
 import sayTheSpire.Output;

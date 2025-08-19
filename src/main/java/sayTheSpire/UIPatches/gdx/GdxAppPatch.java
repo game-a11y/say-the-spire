@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.gdx;
+
 /*
  * import com.badlogic.gdx.backends.lwjgl.LwjglApplication; import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
  * import sayTheSpire.Output;

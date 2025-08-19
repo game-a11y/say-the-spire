@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.map;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.map.MapRoomNode;
 import sayTheSpire.map.BaseRoomNode;

@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.dungeons;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
 import sayTheSpire.Output;

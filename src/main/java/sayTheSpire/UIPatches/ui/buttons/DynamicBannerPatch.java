@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.ui.buttons;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.ui.buttons.DynamicBanner;
 import sayTheSpire.Output;

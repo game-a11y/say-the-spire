@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.ui;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.ui.FtueTip;
 import sayTheSpire.Output;

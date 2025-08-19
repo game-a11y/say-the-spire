@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.events;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.events.RoomEventDialog;
 import com.megacrit.cardcrawl.ui.DialogWord;

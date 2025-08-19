@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.screens.compendium;
+
 import java.util.ArrayList;
 import com.megacrit.cardcrawl.relics.AbstractRelic;
 import com.megacrit.cardcrawl.screens.compendium.RelicViewScreen;

@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.neow;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.neow.NeowEvent;
 import sayTheSpire.Output;

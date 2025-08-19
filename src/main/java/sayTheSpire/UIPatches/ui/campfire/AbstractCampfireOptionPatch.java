@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.ui.campfire;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.ui.campfire.AbstractCampfireOption;
 import sayTheSpire.Output;

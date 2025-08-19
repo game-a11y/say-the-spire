@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.ui.charSelect;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.screens.charSelect.CharacterOption;
 import sayTheSpire.ui.elements.CharacterButtonElement;

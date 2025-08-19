@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.screens.stats;
+
 import java.util.ArrayList;
 import com.megacrit.cardcrawl.core.CardCrawlGame;
 import com.megacrit.cardcrawl.helpers.Hitbox;

@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.blights;
+
 import com.megacrit.cardcrawl.blights.AbstractBlight;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;

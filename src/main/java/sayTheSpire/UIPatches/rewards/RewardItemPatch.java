@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.rewards;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.rewards.RewardItem;
 import sayTheSpire.ui.elements.RewardItemElement;

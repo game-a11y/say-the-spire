@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.helpers.controller;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.evacipated.cardcrawl.modthespire.lib.SpireReturn;
 import com.megacrit.cardcrawl.helpers.ImageMaster;

@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.shop;
+
 import java.util.ArrayList;
 import java.util.HashMap;
 import basemod.ReflectionHacks;

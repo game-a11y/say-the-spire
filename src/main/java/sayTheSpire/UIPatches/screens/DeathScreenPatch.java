@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.screens;
+
 import basemod.ReflectionHacks;
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.screens.DeathScreen;

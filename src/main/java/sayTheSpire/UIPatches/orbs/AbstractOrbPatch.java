@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.orbs;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.orbs.AbstractOrb;
 import sayTheSpire.ui.elements.OrbElement;

@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.screens;
+
 /*
  * This is here in case testing is needed for the unlock text again
  * 

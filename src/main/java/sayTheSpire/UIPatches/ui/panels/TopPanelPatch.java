@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.ui.panels;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import basemod.ReflectionHacks;
 import com.megacrit.cardcrawl.characters.AbstractPlayer;

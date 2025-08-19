@@ -1,3 +1,5 @@
+package sayTheSpire.UIPatches.screens.options;
+
 import com.evacipated.cardcrawl.modthespire.lib.SpirePatch;
 import com.megacrit.cardcrawl.screens.options.Slider;
 import sayTheSpire.Output;
