@@ -19,11 +19,20 @@ public class TolkResourceHandler extends TolkHandler {
         this.setName("tolk_resources");
     }
 
+    /**
+     * Disposes of the DLL resources.
+     * 
+     * This method is called when the game is closed.
+     */
     public void disposeResources() {
+        logger.info("Disposing DLL resources.");
         String resources[] = getResources();
+        String gameDir = System.getProperty("user.dir");
         try {
             for (String resource : resources) {
-                File file = new File(System.getProperty("user.dir") + "/" + resource);
+                String filePath = gameDir + "/" + resource;
+                logger.debug("delete file: " + filePath);
+                File file = new File(filePath);
                 file.delete();
             }
         } catch (Exception e) {
@@ -33,29 +42,59 @@ public class TolkResourceHandler extends TolkHandler {
         logger.info("All files cleared.");
     }
 
+    /**
+     * Copy the required DLL from mods directory to the game directory.
+     * 
+     * @return True if the resources were successfully copied, false otherwise.
+     */
     public Boolean loadResources() {
         try {
+            String gameDir = System.getProperty("user.dir");
+            String modDLLPath = gameDir + "/mods/" + getPath();
             String path = getPath();
             String resources[] = getResources();
-            for (String resource : resources) {
-                InputStream stream = getClass().getResourceAsStream(path + resource);
-                if (stream == null)
-                    System.err.println("input stream for " + path + resource + " is null.");
-                FileOutputStream outStream = new FileOutputStream(System.getProperty("user.dir") + "/" + resource);
-                byte[] buffer = new byte[8192];
-                int len;
-                while ((len = stream.read(buffer)) != -1) {
-                    outStream.write(buffer, 0, len);
+
+            // Check if the mods directory exists, and create it if it doesn't.
+            File modDir = new File(modDLLPath);
+            if (!modDir.exists()) {
+                logger.info("Mods directory does not exist, creating: " + modDLLPath);
+                if (!modDir.mkdirs()) {
+                    logger.error("Failed to create mods directory: " + modDLLPath);
+                    return false;
                 }
-                stream.close();
-                outStream.close();
+                logger.info("Successfully created mods directory: " + modDLLPath);
+            }
+
+            for (String resource : resources) {
+                // 从 mods 目录复制文件到游戏根目录
+                File sourceFile = new File(modDLLPath + resource);
+                File targetFile = new File(gameDir + "/" + resource);
+
+                if (!sourceFile.exists()) {
+                    logger.warn("Source file does not exist: " + sourceFile.getAbsolutePath());
+                    continue;
+                }
+
+                // 使用 Files.copy 进行文件复制
+                try (InputStream inputStream = new java.io.FileInputStream(sourceFile);
+                        FileOutputStream outputStream = new FileOutputStream(targetFile)) {
+
+                    byte[] buffer = new byte[8192];
+                    int len;
+                    while ((len = inputStream.read(buffer)) != -1) {
+                        outputStream.write(buffer, 0, len);
+                    }
+
+                    logger.info("Successfully copied: from " + sourceFile.getAbsolutePath() + " to "
+                            + targetFile.getAbsolutePath());
+                }
             }
         } catch (Exception e) {
-            logger.info(e.getMessage());
+            logger.error("Error copying files from mods directory: " + e.getMessage());
             e.printStackTrace();
             return false;
         }
-        logger.info("All files written");
+        logger.info("All files copied from mods directory");
         return true;
     }
 
@@ -87,9 +126,11 @@ public class TolkResourceHandler extends TolkHandler {
 
     public static String[] getResources() {
         if (!is64Bit()) {
-            return new String[] { "Tolk.dll", "nvdaControllerClient32.dll", "SAAPI32.dll", "Tolk.exp", "Tolk.lib" };
+            return new String[] { "Tolk.dll", "nvdaControllerClient32.dll", "SAAPI32.dll", "BoyCtrl.dll", "ZDSRAPI.dll",
+                    "ZDSRAPI.ini" };
         } else {
-            return new String[] { "Tolk.dll", "nvdaControllerClient64.dll", "SAAPI64.dll", "Tolk.exp", "Tolk.lib" };
+            return new String[] { "Tolk.dll", "nvdaControllerClient64.dll", "SAAPI64.dll", "BoyCtrl-x64.dll",
+                    "ZDSRAPI_x64.dll", "ZDSRAPI.ini" };
         }
     }
 
