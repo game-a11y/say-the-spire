@@ -36,8 +36,6 @@
             <groupId>com.davykager.tolk</groupId>
             <artifactId>Tolk</artifactId>
             <version>1.0.0</version>
-            <scope>system</scope>
-            <systemPath>${basedir}/lib/Tolk.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>com.moandjiezana.toml</groupId>
@@ -77,9 +75,8 @@
                                     <include>com.davykager.tolk</include>
                                     <include>speechd</include>
                                     <include>com.moandjiezana.toml</include>
-<include>org.bigtesting:interpolatd</include>
+                                    <include>org.bigtesting:interpolatd</include>
                                 </includes>
-
                             </artifactSet>
                         </configuration>
                     </execution>
