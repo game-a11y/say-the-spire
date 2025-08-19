@@ -39,12 +39,6 @@
             <scope>compile</scope>
         </dependency>
         <dependency>
-            <groupId>speechd</groupId>
-            <artifactId>speechd</artifactId>
-            <version>unknown</version>
-            <scope>compile</scope>
-        </dependency>
-        <dependency>
             <groupId>com.moandjiezana.toml</groupId>
             <artifactId>toml4j</artifactId>
             <version>0.7.2</version>
@@ -122,4 +116,48 @@
             </plugin>
         </plugins>
     </build>
+
+    <profiles>
+
+        <!-- Unix/Linux environments: Includes speechd dependencies and SpeechdHandler. -->
+        <profile>
+            <id>unix-build</id>
+            <activation>
+                <os>
+                    <family>unix</family>
+                </os>
+            </activation>
+            <dependencies>
+                <dependency>
+                    <groupId>speechd</groupId>
+                    <artifactId>speechd</artifactId>
+                    <version>unknown</version>
+                    <scope>compile</scope>
+                </dependency>
+            </dependencies>
+        </profile>
+        
+        <!-- Non-Unix environments: Excluding SpeechdHandler files -->
+        <profile>
+            <id>non-unix-build</id>
+            <activation>
+                <os>
+                    <family>!unix</family>
+                </os>
+            </activation>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-compiler-plugin</artifactId>
+                        <configuration>
+                            <excludes>
+                                <exclude>**/sayTheSpire/speech/SpeechdHandler.java</exclude>
+                            </excludes>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
 </project>
